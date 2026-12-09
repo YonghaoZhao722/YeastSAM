@@ -14,6 +14,8 @@ YeastSAM is a model and a framework for yeast cell analysis and mask processing.
 
 If you just want to run YeastSAM, you can refer to [µSAM](https://github.com/computational-cell-analytics/micro-sam) to install the framework. We provide custom weights for better yeast cell segmentation that can be downloaded from our [GitHub Releases](https://github.com/YonghaoZhao722/YeastSAM/releases). The custom weights can be used with napari, [BAND](https://computational-cell-analytics.github.io/micro-sam/micro_sam.html#using-micro_sam-on-band), [CLI](https://computational-cell-analytics.github.io/micro-sam/micro_sam.html#using-the-command-line-interface-cli), and [QuPath](https://github.com/ksugar/qupath-extension-sam).
 
+> **Note (`micro_sam` version compatibility):** YeastSAM's current custom weights are based on SAM 1 (`vit_b`) and require **`micro_sam <2`** to use with the napari plugin (`conda install -c conda-forge "micro_sam<2"`). In `micro_sam >=2`, the default napari annotator only supports SAM 2 models, while SAM 1 functionality is available via the `micro_sam v1` CLI / `micro_sam.v1` Python API.
+
 ## Dataset
 The dataset used for training and validation can be found at Zenodo: https://zenodo.org/records/17204942, including DIC and the masks.
 

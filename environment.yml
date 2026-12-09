@@ -4,6 +4,6 @@ channels:
   - defaults
 dependencies:
   - python=3.10
-  - micro_sam
+  - micro_sam <2
   - opencv
   - pip

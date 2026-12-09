@@ -14,9 +14,9 @@ def ensure_microsam():
         import micro_sam  # noqa: F401
     except ImportError as e:
         raise ImportError(
-            "YeastSAM requires `micro-sam` (only available via conda).\n"
+            "YeastSAM requires `micro_sam` (<2, available via conda).\n"
             "Please run:\n"
-            "  conda install -c conda-forge micro-sam\n"
+            '  conda install -c conda-forge "micro_sam<2"\n'
             f"Original error: {e}"
         )
 
